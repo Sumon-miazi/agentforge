@@ -1,3 +1,7 @@
 # Gemini Review
 
-Waiting for Gemini review. PC Muse gap-check summary is in PLAN.md revised pace.
+2026-12-30: Approved with 3 tweaks.
+1. Illegal action: stay in place + small penalty.
+2. World enforces max_steps (e.g. 50).
+3. Brain save/load stubs until Q-learning table exists Week 5+.
+Weeks 1-4 achievable; Week 3 classes may spill into Week 4.
